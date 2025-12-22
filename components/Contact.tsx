@@ -15,7 +15,7 @@ const Contact: React.FC = () => {
                     <h3 className="text-zinc-500 text-sm uppercase tracking-widest mb-4">Kontak</h3>
                     <div className="flex flex-col gap-2">
                         <a href="mailto:shipay@zohomail.com" className="text-2xl text-white hover:text-accent transition-colors font-medium">shipay@zohomail.com</a>
-                        <a href="https://wa.me/6283173420347?text=hY" className="text-2xl text-white hover:text-accent transition-colors font-medium">+62 831-7342-0347</a>
+                        <a href="https://wa.me/6281276400345?text=hY" className="text-2xl text-white hover:text-accent transition-colors font-medium">+62 812-7640-0345</a>
                     </div>
                 </div>
 
